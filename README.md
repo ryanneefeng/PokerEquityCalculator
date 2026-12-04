@@ -25,6 +25,18 @@ python main.py
 
 ## Modes
 
+To watch a complete sample hand with real equity calculations:
+
+```bash
+python examples/full_hand_demo.py --step
+```
+
+The demo echoes its scripted answers and pauses before the flop, turn, and river.
+It starts with pocket kings and $500 stacks, calls twice, raises on the turn,
+and bets the river. The final hand is four kings: a $188 pot and $94 net profit.
+Its history uses a temporary database, leaving your saved hands untouched.
+Omit `--step` to play through automatically.
+
 | Mode | Behavior |
 | --- | --- |
 | **1 - Single calculation** | Analyze one pre-flop, flop, turn, or river state, including contributions, stacks, folds, exposed cards, and eligible pots. Does not save a session hand. |
